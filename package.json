@@ -12,19 +12,19 @@
     "test:coverage": "vitest run --coverage --passWithNoTests"
   },
   "dependencies": {
-    "@tanstack/react-query": "^5.95.2",
-    "axios": "^1.14.0",
-    "react": "^19.2.4",
-    "react-dom": "^19.2.4",
+    "@tanstack/react-query": "^5.101.2",
+    "axios": "^1.18.1",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7",
     "react-dropzone": "^15.0.0",
-    "react-router-dom": "^7.13.2",
-    "recharts": "^3.8.1"
+    "react-router-dom": "^7.18.0",
+    "recharts": "^3.9.0"
   },
   "devDependencies": {
     "@eslint/js": "^9.27.0",
     "@tailwindcss/vite": "^4.2.2",
     "@types/node": "^25.5.2",
-    "@types/react": "^19.2.14",
+    "@types/react": "^19.2.17",
     "@types/react-dom": "^19.2.3",
     "@vitejs/plugin-react": "^6.0.1",
     "@vitest/coverage-v8": "^4.1.2",
